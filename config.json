@@ -1,18 +1,20 @@
 {
   "targetDate": "2027-08-03",
-  '화면전환간격늘리기 10
+  '화면전환간격늘리기 10초에한번식 전환
   "intervalSec": 20,
   "reloadIntervalMs": 600000,
   "logoSrc": "logo.png",
   "logoSize": 575,
   "bgSrc": "",
+  `홈스테이 수용인원 
   "homestayPeople": 201,
+  `홈스테이 가구수
   "homestayHouseholds": 33,
-  "volunteers": 10,
-  "donation": 528200000,
+  "volunteers": 10,  '봉사자수
+  "donation": 528200000,   '기부금현황
   "layoutType": "grid2",
   '화면스크롤속도 55
-  "scrollSpeed": 65,
+  "scrollSpeed": 65,  '홈스테이 가정 스크롤 속도
   "hostNames": [
     "주임신부님",
     "부주임신부님",
