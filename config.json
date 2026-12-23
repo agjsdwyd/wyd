@@ -1,7 +1,7 @@
 {
   "targetDate": "2027-08-03",
   '화면전환간격늘리기 10
-  "intervalSec": 20,
+  "intervalSec": 30,
   "reloadIntervalMs": 600000,
   "logoSrc": "logo.png",
   "logoSize": 575,
@@ -12,7 +12,7 @@
   "donation": 528200000,
   "layoutType": "grid2",
   '화면스크롤속도 55
-  "scrollSpeed": 80,
+  "scrollSpeed": 100,
   "hostNames": [
     "주임신부님",
     "부주임신부님",
