@@ -1,6 +1,6 @@
 {
   "targetDate": "2027-08-03",
-  "intervalSec": 16,
+  "intervalSec": 15,
   "reloadIntervalMs": 600000,
   "logoSrc": "logo.png",
   "logoSize": 575,
