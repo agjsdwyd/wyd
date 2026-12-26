@@ -4,7 +4,7 @@
   "reloadIntervalMs": 600000,
   "logoSrc": "logo.png",
   "logoSize": 575,
-  "bgSrc": "",
+  "bgSrc": "bg-seoul-youth.png",
   "homestayPeople": 208,
   "homestayHouseholds": 36,
   "volunteers": 10,
