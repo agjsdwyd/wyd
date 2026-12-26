@@ -1,6 +1,6 @@
 {
   "targetDate": "2027-08-03",
-  "intervalSec": 15,
+  "intervalSec": 12,
   "reloadIntervalMs": 600000,
   "logoSrc": "logo.png",
   "logoSize": 575,
@@ -10,7 +10,7 @@
   "volunteers": 10,
   "donation": 410114272,
   "layoutType": "grid2",
-  "scrollSpeed": 100,
+  "scrollSpeed": 130,
   "hostNames": [
     "주임신부님",
 "부주임신부님",
