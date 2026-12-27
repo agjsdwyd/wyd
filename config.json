@@ -5,12 +5,12 @@
   "logoSrc": "logo.png",
   "logoSize": 575,
   "bgSrc": "bg-seoul-youth.png",
-  "homestayPeople": 208,
-  "homestayHouseholds": 36,
+  "homestayPeople": 214,
+  "homestayHouseholds": 38,
   "volunteers": 10,
   "donation": 410114272,
   "layoutType": "grid2",
-  "scrollSpeed": 120,
+  "scrollSpeed": 130,
   "hostNames": [
     "주임신부님",
 "부주임신부님",
@@ -47,6 +47,8 @@
 "이♡희 요한레오나르디",
 "노♡원 스테파노",
 "김♡숙 세실리아",
-"위♡희 스텔라"
+"위♡희 스텔라",
+"홍♡근 사도요한",
+"이♡정 라우렌시아"
   ]
 }
