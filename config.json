@@ -5,12 +5,12 @@
   "logoSrc": "logo.png",
   "logoSize": 575,
   "bgSrc": "bg-seoul-youth.png",
-  "homestayPeople": 233,
-  "homestayHouseholds": 43,
+  "homestayPeople": 238,
+  "homestayHouseholds": 45,
   "volunteers": 13,
   "donation": 440202000,
   "layoutType": "grid2",
-  "scrollSpeed": 180,
+  "scrollSpeed": 190,
   "hostNames": [
     "주임신부님",
 "부주임신부님",
@@ -58,6 +58,8 @@
 "김♡옥 율리아나",
 "이♡옥 아가다",
 "정♡정 율리아나",
+"백♡화 안나", 
+"이♡아 프란치스카",
 "&nbsp;&nbsp;&nbsp;&nbsp;",
 "&nbsp;&nbsp;&nbsp;&nbsp;"    
   ]
