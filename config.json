@@ -10,7 +10,7 @@
   "volunteers": 13,
   "donation": 440202000,
   "layoutType": "grid2",
-  "scrollSpeed": 190,
+  "scrollSpeed": 200,
   "hostNames": [
     "주임신부님",
 "부주임신부님",
@@ -61,6 +61,8 @@
 "백♡화 안나", 
 "이♡아 프란치스카",
 "&nbsp;&nbsp;&nbsp;&nbsp;",
+"&nbsp;&nbsp;&nbsp;&nbsp;",
+"&nbsp;&nbsp;&nbsp;&nbsp;",    
 "&nbsp;&nbsp;&nbsp;&nbsp;"    
   ]
 }
